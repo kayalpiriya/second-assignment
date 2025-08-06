@@ -1,0 +1,10 @@
+let names = ["dasi", "sathu", "sajeeth","olir"];
+console.log(names);
+names.push("hari");
+names.pop();
+let name =names[2];
+console.log(name);
+let myArray=[];
+myArray.push("kayal");
+console.log(myArray);
+names.includes("thara");
